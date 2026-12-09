@@ -26,7 +26,7 @@ jobs:
           distribution: temurin
           cache: gradle
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@463133d79af6d001e45482f356e244208e65f0c5
+        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd
         with:
           role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/${{ secrets.CODE_ARTIFACT_READ_ROLE }}
           aws-region: us-east-1
@@ -69,7 +69,7 @@ jobs:
           distribution: temurin
           cache: gradle
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@463133d79af6d001e45482f356e244208e65f0c5
+        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd
         with:
           role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/${{ secrets.CODE_ARTIFACT_WRITE_ROLE }}
           aws-region: us-east-1

@@ -10,6 +10,8 @@ node_modules/
 .DS_Store
 .gradle
 build
+!/.devcontainer/devcontainer.json
+!/.devcontainer/devcontainer-lock.json
 !/.github/workflows/pull-request-lint.yml
 !/.github/workflows/build.yml
 !/.github/workflows/upgrade-nodejs-dependencies.yml
